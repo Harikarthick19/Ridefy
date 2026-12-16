@@ -1,0 +1,146 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme inline {
+  --font-sans: "Avenir Next", Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-background: var(--paper);
+  --color-foreground: var(--ink);
+  --color-card: var(--card);
+  --color-card-foreground: var(--ink);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--ink);
+  --color-primary: var(--acc);
+  --color-primary-foreground: var(--on);
+  --color-secondary: var(--soft);
+  --color-secondary-foreground: var(--ink);
+  --color-muted: var(--soft);
+  --color-muted-foreground: var(--muted);
+  --color-accent: var(--soft);
+  --color-accent-foreground: var(--ink);
+  --color-destructive: #b42318;
+  --color-destructive-foreground: #ffffff;
+  --color-border: var(--line);
+  --color-input: var(--line);
+  --color-ring: var(--acc);
+}
+
+:root {
+  --paper: #ece8df;
+  --card: #faf8f3;
+  --ink: #13211c;
+  --muted: #68726c;
+  --line: rgba(19, 33, 28, 0.13);
+  --line-strong: rgba(19, 33, 28, 0.28);
+  --acc: #0f3d31;
+  --on: #f4f1ea;
+  --soft: #e4dfd3;
+
+  --status-success: #0f3d31;
+  --status-success-subtle: #dfe8e3;
+  --status-warning: #9a5b13;
+  --status-warning-subtle: #f4ead8;
+  --status-danger: #b42318;
+  --status-danger-subtle: #f7e1df;
+  --status-info: #1b2b4a;
+  --status-info-subtle: #e3e7ee;
+}
+
+* {
+  border-color: var(--line);
+}
+
+html,
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: "Avenir Next", Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif-editorial {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp Google-Maps-like road canvas for Tamil Nadu */
+.ridefy-map-tiles .leaflet-container {
+  background: #e9e5da;
+  font-family: "Avenir Next", Inter, system-ui, sans-serif;
+}
+
+/* Ridefy perforated ticket card notches */
+.ridefy-ticket {
+  position: relative;
+}
+.ridefy-ticket::before,
+.ridefy-ticket::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--card);
+  left: 50%;
+  margin-left: -7px;
+  z-index: 2;
+}
+.ridefy-ticket::before {
+  top: -7px;
+}
+.ridefy-ticket::after {
+  bottom: -7px;
+}
+
+@keyframes ridefy-indeterminate {
+  0% {
+    left: -35%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.ridefy-pulse-bar {
+  animation: ridefy-indeterminate 1.3s ease-in-out infinite;
+}
+
+@keyframes ridefy-pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes ridefy-check-draw {
+  0% {
+    stroke-dashoffset: 48;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.ridefy-pop-in {
+  animation: ridefy-pop-in 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.ridefy-check-path {
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  animation: ridefy-check-draw 0.48s 0.15s ease-out forwards;
+}

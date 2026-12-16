@@ -1,0 +1,23 @@
+Copyright (c) 2026 Harikarthick (@Harikarthick19)
+All Rights Reserved.
+
+PROPRIETARY SHOWCASE LICENSE — NO PERMISSION TO PULL, COPY, OR INTEGRATE
+
+This repository ("Ridefy") is published publicly strictly for personal
+portfolio presentation, architectural review, and evaluation purposes.
+
+Without prior explicit written permission from the copyright holder
+(Harikarthick / @Harikarthick19):
+  1. You may NOT pull, import, vendor, mirror, or integrate this source code,
+     UI components, architecture, or assets into any other project, repository,
+     internal company codebase, or product (commercial or non-commercial).
+  2. You may NOT modify, redistribute, sublicense, or deploy this software as
+     a hosted service or commercial offering.
+  3. No patent, trademark, or open-source license (such as MIT, Apache, or GPL)
+     is granted or implied by the public visibility of this repository.
+
+DISCLAIMER OF WARRANTY:
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. ALL AUTHENTICATION, GPS TELEMETRY, DISPATCH COUNTDOWNS, FARE
+ESTIMATES, AND SOS WORKFLOWS RUN IN DEMONSTRATION SIMULATION MODE ONLY AND
+MUST NOT BE USED FOR PRODUCTION OPERATIONS OR REAL-WORLD SAFETY DISPATCH.
